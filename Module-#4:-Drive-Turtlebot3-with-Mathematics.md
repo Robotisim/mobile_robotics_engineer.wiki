@@ -42,9 +42,8 @@
     ```
     export TURTLEBOT3_MODEL=waffle_pi
     ```
-- Run go to goal launch file (There are other step wise created launch files as well)
+- Run go to goal launch file (There are other step-wise created launch files as well)
     ```
-     ros2 launch  drive_tb3 p3_a_maths.launch.py
-
+     ros2 launch  drive_tb3_m4 m4_d_maths.launch.py 
     ```
 
