@@ -1,5 +1,5 @@
-### Module # 5 Overview :
-- package : **drive_tb3**
+### Module # 7 Overview :
+- package : **drive_tb3** and **autonomous_tb3**
 - Understand how Nav2 and slam toolbox work together to perform
     - Autonomous navigation
     - Waypoint Naviation
@@ -35,9 +35,13 @@
     ```
     export TURTLEBOT3_MODEL=waffle_pi
     ```
-- Run Rviz and Astar Search Algorithm
+- To spawn maze and start mapping and drive to produce map
     ```
-     ros2 launch  path_planning astart.launch.py
+     ros2 launch  drive_tb3_m7 m7_a_maze_mapping.launch.py 
+     ros2 run teleop_twist_keyboard teleop_twist_keyboard # on another terminal
     ```
-- Perform pose estimation first ( down right) - then give a goal
+- Provide Starting point on the map on Rviz by selecting pose estimate marker then give Nav2 goal thorugh marker
+    ```
+     ros2 launch  drive_tb3_m7 m7_b_maze_navigation.launch.py 
+    ```
 
