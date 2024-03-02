@@ -43,11 +43,10 @@
     ```
 - Run robot maze solving using Lidar
     ```
-     ros2 launch drive_tb3 ros2 launch  drive_tb3 p5_a_maze_solve.launch.py
+     ros2 launch  drive_tb3_m5 m5_a_maze_solve.launch.py
     ```
 - Run Line Following robot with Computer Vision
     ```
-     ros2 launch drive_tb3 p5_b_line_following.launch.py
-
+     ros2 launch  drive_tb3_m5 m5_b_line_following.launch.py
     ```
 
