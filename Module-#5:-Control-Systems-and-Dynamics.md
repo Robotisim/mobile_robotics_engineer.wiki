@@ -1,6 +1,6 @@
 ### Module # 5 Overview :
 - package : **control_systems**
-- In this package we will learn how to write nodes to process sensor data from gazebo simulation and create Custom maze
+- In this package we will learn how to write and configure controllers for your robots in simulation.
     - P controller for go to goal
     - ros2_control : Different Controllers in Simulations
 
