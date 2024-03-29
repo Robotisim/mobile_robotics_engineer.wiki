@@ -1,9 +1,11 @@
 ### Module # 1 Overview :
-- package : **robot_motion**
+- package : **cpp_fundamentals**
 - C++ concepts are taught in this package
     - OOP
     - Cmake
     - Shared pointers
+    - Namespaces
+    - Templates
 
 ### Dependencies
 - Ubuntu 22.04 LTS
@@ -13,16 +15,16 @@
 ### Running Project
 - Create you own workspace
     ```
-    mkdir -p ~/ros2_my_ws/src
-    cd ~/ros2_my_ws/src
+    mkdir -p ~/robotisim_ws/src
+    cd ~/robotisim_ws/src
     ```
 - Clone repository
     ```
-    https://github.com/Robotisim/robotics_software_engineer.git
+    git clone https://github.com/Robotisim/robotics_software_engineer.git
     ```
 - Build your workspace
     ```
-    cd ~/ros2_my_ws/src/robotics_software_engineer/robot_motion/
+    cd ~/robotisim_ws/src/robotics_software_engineer/cpp_fundamentals/
     mkdir build
     cd build
     cmake ..
@@ -30,6 +32,6 @@
     ```
 - Run executable
     ```
-    ./robot_motion
+    ./lib_lf
     ```
 
