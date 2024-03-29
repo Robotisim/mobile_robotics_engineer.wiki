@@ -10,10 +10,7 @@
 - Ubuntu 22.04 LTS
 - Vscode
 - ROS2 Humble
-- Driving Tele-Op Package
-    ```
-    sudo apt-get install ros-humble-teleop-twist-keyboard
-    ```
+
 ### Running Project
 - Create you own workspace ( if not done already )
     ```
@@ -26,14 +23,11 @@
     ```
 - Install dependencies
     ```
-    cd ~/ros2_my_ws/src/robotics_software_engineer
-    vcs import < dependencies.repos
-    cd ~/ros2_my_ws/
+    cd ~/robotisim_ws/
     rosdep install --from-paths src --ignore-src -r -y
     ```
 - Build your workspace
     ```
-    cd ~/ros2_my_ws/
     colcon build && source ~/ros2_my_ws/install/setup.bash
     ```
 - Run Rviz Robot
