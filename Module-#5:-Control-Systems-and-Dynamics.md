@@ -28,8 +28,13 @@
     ```
 - Export TurtleBot model
     ```
+    source install/setup.bash
     export TURTLEBOT3_MODEL=waffle_pi
     ```
+- Run Go to Goal Behavior
+   ```
+   ros2 launch  control_systems goal_planer.launch.py 
+   ```
 - Run robot with velocity controller
     ```
      ros2 launch control_systems velocity_controller.launch.py
